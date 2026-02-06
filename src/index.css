@@ -1,0 +1,6 @@
+/* Contact input field */
+.form-control:focus {
+    border-color: #000000 !important; 
+    box-shadow: none !important;      
+    outline: 0 none;
+}
